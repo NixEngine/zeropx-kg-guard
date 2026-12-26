@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zeropx-kg-guard"
+version = "1.2.0"
+description = "Heterogeneous Knowledge-Graph ETL (GraphML/GEXF/RDF/SQLite FTS5) & Detached Hash-Bound Supply-Chain Release Guard Suite"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "ZeroPx Sovereign Systems", email = "commercial@zeropx.ai"}]
+dependencies = []
+
+[project.scripts]
+zeropx-kg-guard = "zeropx_kg_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.urls]
+Homepage = "https://github.com/NixEngine/zeropx-kg-guard"
+Repository = "https://github.com/NixEngine/zeropx-kg-guard"
+Issues = "https://github.com/NixEngine/zeropx-kg-guard/issues"
